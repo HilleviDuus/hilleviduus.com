@@ -8,7 +8,7 @@ body {
   margin: 42px auto;
   padding: 0 18px;
   font-family: "Courier New", Courier, monospace;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 400;
   line-height: 1.55;
 }
@@ -41,6 +41,13 @@ a.active {
 
 main {
   max-width: 620px;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: 1.55;
 }
 
 p {
@@ -85,6 +92,10 @@ li {
 
 .work-year .work-item {
   margin-top: 12px;
+}
+
+.work-item a {
+  text-decoration: underline;
 }
 
 .work-year .work-item:first-of-type {
